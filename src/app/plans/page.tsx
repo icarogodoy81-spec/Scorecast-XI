@@ -4,6 +4,7 @@ const plans = [
   {
     name: 'Free',
     price: '£0',
+    billingNote: 'Free, always',
     description: 'Get started and compete with friends.',
     features: [
       'Access to 1 league',
@@ -15,7 +16,8 @@ const plans = [
   },
   {
     name: 'Star',
-    price: 'Coming soon',
+    price: '£2.49',
+    billingNote: 'Per month · subscriptions coming soon',
     description: 'The complete Scorecast XI experience.',
     features: [
       'Access to all leagues',
@@ -53,13 +55,7 @@ export default function PlansPage() {
               <p className="plan-description">{plan.description}</p>
 
               <p className="price">{plan.price}</p>
-              {plan.price === '£0' ? (
-                <p className="billing-note">Free, always</p>
-              ) : (
-                <p className="billing-note">
-                  Subscription pricing to be announced
-                </p>
-              )}
+              <p className="billing-note">{plan.billingNote}</p>
 
               <ul>
                 {plan.features.map((feature) => (
