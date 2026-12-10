@@ -17,7 +17,7 @@ const plans = [
   {
     name: 'Star',
     price: '£2.49',
-    billingNote: 'Per month · subscriptions coming soon',
+    billingNote: 'Per month',
     description: 'The complete Scorecast XI experience.',
     features: [
       'Access to all leagues',
@@ -69,19 +69,14 @@ export default function PlansPage() {
               <button
                 className="plan-button"
                 type="button"
-                disabled
-                aria-label={`${plan.name} membership — subscriptions not available yet`}
+                disabled={plan.name === 'Free'}
+                aria-label={`${plan.name} membership`}
               >
-                {plan.name === 'Free' ? 'Current free option' : 'Coming soon'}
+                {plan.name === 'Free' ? 'Current free option' : 'Subscribe'}
               </button>
             </article>
           ))}
         </section>
-
-        <p className="plans-footnote">
-          Membership subscriptions are not available yet. No payment will be
-          taken from this page.
-        </p>
       </div>
 
       <style jsx>{`
@@ -210,13 +205,6 @@ export default function PlansPage() {
           margin-top: auto;
           opacity: 0.65;
           cursor: not-allowed;
-        }
-
-        .plans-footnote {
-          margin: 24px 0 0;
-          color: #94a3b8;
-          font-size: 13px;
-          text-align: center;
         }
 
         @media (max-width: 560px) {
