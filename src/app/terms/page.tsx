@@ -27,7 +27,7 @@ const sections = [
         <p>
           You must provide accurate account information and keep your login
           details secure. You are responsible for activity carried out through
-          your account. Contact us at <strong>[support email]</strong> promptly
+          your account. Contact us at <strong>[support@scorecastxi.com]</strong> promptly
           if you believe someone has accessed your account without permission.
         </p>
         <p>
@@ -149,7 +149,7 @@ const sections = [
       <>
         <p>
           You can stop using Scorecast XI and request account closure by
-          contacting <strong>[support email]</strong>. Closing your account does
+          contacting <strong>[support:scorecastxi.com]</strong>. Closing your account does
           not automatically cancel a subscription purchased through Google Play
           or another payment provider; cancel it separately with that provider.
         </p>
@@ -199,13 +199,11 @@ const sections = [
       <>
         <p>For questions, support, or complaints, contact:</p>
         <p>
-          <strong>[Legal business name]</strong>
+          <strong>[VG Software]</strong>
           <br />
-          Email: <strong>[support email]</strong>
+          Email: <strong>[support@scorecastxi.com]</strong>
           <br />
-          Address: <strong>[postal address]</strong>
-        </p>
-      </>
+           </>
     ),
   },
   {
@@ -235,9 +233,9 @@ export default function TermsPage() {
           Terms and Conditions
         </h1>
         <p className="mt-4 text-sm text-slate-400">
-          Effective date: [DD Month YYYY]
+          Effective date: [01 January 2027]
           <br />
-          Last updated: [DD Month YYYY]
+          Last updated: [01 January 2027]
         </p>
         <p className="mt-6 leading-7 text-slate-300">
           These Terms and Conditions apply to Scorecast XI, including our mobile

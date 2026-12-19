@@ -10,7 +10,7 @@ const sections = [
     title: "1. Who we are",
     content: (
       <p>
-        Scorecast XI is operated by <strong>[Legal business name]</strong> (“we”,
+        Scorecast XI is operated by <strong>VG Software</strong> (“we”,
         “us”, or “our”), of <strong>[registered business address]</strong>. This
         policy explains how we handle personal information when you use our
         website, mobile app, and related services.
@@ -222,12 +222,10 @@ const sections = [
           <strong>[Legal business name]</strong>
           <br />
           Email:{" "}
-          <a href="mailto:[privacy contact email]">
+          <a href="mailto:[support@scorecastxi.com]">
             [privacy contact email]
           </a>
           <br />
-          Address: [postal address]
-        </address>
       </>
     ),
   },
