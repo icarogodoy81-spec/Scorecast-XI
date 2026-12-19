@@ -11,6 +11,7 @@
   "dependencies": {
     "@capacitor/android": "^8.5.2",
     "@capacitor/core": "^8.5.2",
+    "@capgo/native-purchases": "^8.9.16",
     "@supabase/ssr": "^0.12.3",
     "@supabase/supabase-js": "^2.111.0",
     "dotenv": "^17.4.2",
