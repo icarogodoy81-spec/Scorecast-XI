@@ -27,7 +27,7 @@ const sections = [
         <p>
           You must provide accurate account information and keep your login
           details secure. You are responsible for activity carried out through
-          your account. Contact us at <strong>[support@scorecastxi.com]</strong> promptly
+          your account. Contact us at <strong>support@scorecastxi.com</strong> promptly
           if you believe someone has accessed your account without permission.
         </p>
         <p>
@@ -149,7 +149,7 @@ const sections = [
       <>
         <p>
           You can stop using Scorecast XI and request account closure by
-          contacting <strong>[support:scorecastxi.com]</strong>. Closing your account does
+          contacting <strong>support:scorecastxi.com</strong>. Closing your account does
           not automatically cancel a subscription purchased through Google Play
           or another payment provider; cancel it separately with that provider.
         </p>
@@ -199,9 +199,9 @@ const sections = [
       <>
         <p>For questions, support, or complaints, contact:</p>
         <p>
-          <strong>[VG Software]</strong>
+          <strong>VG Software</strong>
           <br />
-          Email: <strong>[support@scorecastxi.com]</strong>
+          Email: <strong>support@scorecastxi.com</strong>
           <br />
            </>
     ),

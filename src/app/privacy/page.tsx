@@ -11,7 +11,7 @@ const sections = [
     content: (
       <p>
         Scorecast XI is operated by <strong>VG Software</strong> (“we”,
-        “us”, or “our”), of <strong>[registered business address]</strong>. This
+        “us”, or “our”), of <strong>UK</strong>. This
         policy explains how we handle personal information when you use our
         website, mobile app, and related services.
       </p>
@@ -243,9 +243,9 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="mt-4 text-sm text-slate-400">
-            Effective date: [DD Month YYYY]
+            Effective date: 01 January 2026
             <br />
-            Last updated: [DD Month YYYY]
+            Last updated: 01 January 2026
           </p>
           <p className="mt-5 leading-7 text-slate-300">
             This policy applies to Scorecast XI, including our mobile app and
