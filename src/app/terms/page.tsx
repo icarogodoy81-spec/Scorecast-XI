@@ -1,3 +1,10 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Terms and Conditions | Scorecast XI",
+  description: "Terms and conditions for using Scorecast XI.",
+};
+
 const sections = [
   {
     title: "1. What Scorecast XI does",
@@ -27,8 +34,9 @@ const sections = [
         <p>
           You must provide accurate account information and keep your login
           details secure. You are responsible for activity carried out through
-          your account. Contact us at <strong>support@scorecastxi.com</strong> promptly
-          if you believe someone has accessed your account without permission.
+          your account. Contact us at{" "}
+          <strong>support@scorecastxi.com</strong> promptly if you believe
+          someone has accessed your account without permission.
         </p>
         <p>
           You must use Scorecast XI lawfully and respectfully. You must not
@@ -77,16 +85,16 @@ const sections = [
         <p>
           For subscriptions purchased through Google Play, Google Play processes
           the payment and manages the subscription. You can review or cancel it
-          in your Google Play account under <strong>Payments &amp;
-          subscriptions → Subscriptions</strong>. Uninstalling the app does not
-          cancel a subscription.
+          in your Google Play account under{" "}
+          <strong>Payments &amp; subscriptions → Subscriptions</strong>.
+          Uninstalling the app does not cancel a subscription.
         </p>
         <p>
           After cancellation, Star normally remains available until the end of
           the current paid period. Cancellation stops future renewals; it does
           not automatically refund a payment already made. Refund requests are
           subject to applicable law and the payment provider’s refund process.
-          For help, contact <strong>[support email]</strong>.
+          For help, contact <strong>support@scorecastxi.com</strong>.
         </p>
         <p>
           If subscriptions are offered through another payment provider, its
@@ -149,9 +157,13 @@ const sections = [
       <>
         <p>
           You can stop using Scorecast XI and request account closure by
-          contacting <strong>support:scorecastxi.com</strong>. Closing your account does
-          not automatically cancel a subscription purchased through Google Play
-          or another payment provider; cancel it separately with that provider.
+          contacting{" "}
+          <a href="mailto:support@scorecastxi.com">
+            support@scorecastxi.com
+          </a>
+          . Closing your account does not automatically cancel a subscription
+          purchased through Google Play or another payment provider; cancel it
+          separately with that provider.
         </p>
         <p>
           We may suspend or close an account if we reasonably believe these
@@ -201,9 +213,12 @@ const sections = [
         <p>
           <strong>VG Software</strong>
           <br />
-          Email: <strong>support@scorecastxi.com</strong>
-          <br />
-           </>
+          Email:{" "}
+          <a href="mailto:support@scorecastxi.com">
+            support@scorecastxi.com
+          </a>
+        </p>
+      </>
     ),
   },
   {
