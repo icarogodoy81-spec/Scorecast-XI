@@ -15,6 +15,8 @@ const NAV_LINKS = [
   { href: "/leagues", label: "Leagues" },
   { href: "/plans", label: "Plans & Membership" },
   { href: "/how-it-works", label: "How to Play" },
+  { href: "/terms", label: "Terms & Conditions" },
+  { href: "/privacy", label: "Privacy Policy" },
 ];
 
 export default function Dashboard() {
