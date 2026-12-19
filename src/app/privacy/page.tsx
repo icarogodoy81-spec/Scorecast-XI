@@ -243,9 +243,9 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="mt-4 text-sm text-slate-400">
-            Effective date: 01 January 2026
+            Effective date: 01 January 2027
             <br />
-            Last updated: 01 January 2026
+            Last updated: 01 January 2027
           </p>
           <p className="mt-5 leading-7 text-slate-300">
             This policy applies to Scorecast XI, including our mobile app and

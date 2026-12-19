@@ -227,8 +227,7 @@ const sections = [
       <p>
         These terms are governed by the laws of{" "}
         <strong>
-          [England and Wales / Scotland / Northern Ireland — select the correct
-          jurisdiction]
+          The United Kingdom of Great Britain and Northern Ireland
         </strong>
         . If you are a consumer, you may also be entitled to bring a claim in
         the courts where you live.
@@ -254,9 +253,9 @@ export default function TermsPage() {
         </p>
         <p className="mt-6 leading-7 text-slate-300">
           These Terms and Conditions apply to Scorecast XI, including our mobile
-          app and website at <strong>[website URL]</strong>. The service is
-          operated by <strong>[legal business name]</strong>, of{" "}
-          <strong>[registered business address]</strong> (“we”, “us”, or “our”).
+          app and website at <strong>WWW.SCORECASTXI.COM</strong>. The service is
+          operated by <strong>VG Software</strong>, of{" "}
+          <strong>UK</strong> (“we”, “us”, or “our”).
         </p>
         <p className="mt-4 leading-7 text-slate-300">
           By creating an account or using Scorecast XI, you agree to these
